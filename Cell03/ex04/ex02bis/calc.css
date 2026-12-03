@@ -1,0 +1,18 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input, select {
+    padding: 8px;
+    font-size: 16px;
+}
